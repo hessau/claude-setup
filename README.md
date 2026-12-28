@@ -12,7 +12,11 @@ Everything needed to make Claude Code work the same way on another laptop, and w
 ## Set up a new laptop
 
 1. Install Claude Code and sign in with the same Claude account.
-2. Install the two tools the status line uses: `brew install jq bc`
+2. Install `git`, `jq` and `bc`. The install script and the status line use them.
+   - Mac: `brew install git jq bc`
+   - Ubuntu or Debian: `sudo apt install git jq bc`
+   - Fedora: `sudo dnf install git jq bc`
+   - Arch: `sudo pacman -S git jq bc`
 3. Clone this repository, open its folder, and run `./install.sh`
 4. Start a new Claude session and type `/`. You should see `challenge-project` and `design-product`.
 5. Look for `write-requirements` and `find-requirement-gaps` in the same list. If they are missing, run `./install.sh --with-account-skills`. Don't use that option when they are already there, or each will appear twice.
